@@ -1,15 +1,14 @@
 @import "tailwindcss";
 
-*{
+@layer base{  *{
     padding:0;
     margin: 0;
-}
-
+}}
 .herosection-wrapper{
     position: relative;
     background-image: url("../asssets/file.svg");
     background-size: cover;
-    
+  
 
 }
 
@@ -20,4 +19,8 @@
         background-repeat: none;
         box-sizing: border-box;
     }
+}
+
+.section-header{
+    margin: ;
 }

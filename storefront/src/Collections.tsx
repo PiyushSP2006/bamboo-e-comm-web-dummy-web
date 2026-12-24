@@ -12,21 +12,20 @@ export function Collections(){
                  w-[90%] h-[90%]
                 ">
                     <span className="section-name inline-block
-                        bg-[#b5d57f] px-8 py-2
+                        bg-[#b5d57f] px-8 py-1
+                        rounded-xl 
                     "> collections</span> 
                     
-                    <span className="section-nummber">/01</span>
+                    <span className="section-nummber inline-block
+                        bg-[#9ab769] px-6 py-1
+                        rounded-xl
+                        ">/01</span>
                 </div>
                 <div className="section-header-bottom
                     border-y border-[#F6F6F6] py-4
                     w-[100%] h-[10%]
                 ">
-                    {/* <div style={{
-                        borderBlockStyle:"solid",
-                        border
-                    }}>
-
-                    </div> */}
+    
                 </div>
             </div>
         </div>
