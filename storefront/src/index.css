@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+*{
+    padding:0;
+    margin: 0;
+}
+
+.herosection-wrapper{
+    position: relative;
+    background-image: url("../asssets/file.svg");
+    background-size: cover;
+    
+
+}
+
+@media screen and (width<600px){
+    .herosection-wrapper{
+        background-size: cover;
+        background-position: center;
+        background-repeat: none;
+        box-sizing: border-box;
+    }
+}
