@@ -1,0 +1,35 @@
+.rounded-thing{
+    width: 100dvw;
+    height:30dvh;
+    background-color: white; 
+    display: flex;
+    flex-direction: row;
+}
+*{
+    background-color: black;
+    margin: 0;
+    padding: 0;
+}
+.r1,.r2,.r3,.r4,.r5{
+    height: 100%;
+    width:3%;
+    background-color: rgb(202, 202, 202);
+    border-radius: 50%;
+    margin-left: 2%;
+}
+.r1{
+    width: 3%;
+}
+.r2{
+    width: 2.6%;
+}
+.r3{
+    width:1.4%;
+}
+
+.r4{
+    width: 1.2%;
+}
+.r5{
+    width: 0.8%
+}
