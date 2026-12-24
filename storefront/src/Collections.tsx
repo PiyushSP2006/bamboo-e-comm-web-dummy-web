@@ -1,33 +1,14 @@
+import { Section_header } from "./additional_components/Section_header"
+
 export function Collections(){
     return(
         <div className="
-            w-[100dvw] h-[100dvh]
+            w-[100dvw] h-[150dvh]
         ">
-            <div className=" section-header
-                flex flex-col justify-center items-center
-                w-[100%] h-[15%]
-            ">
-                <div className="section-header-wrapper
-                 flex flex-row justify-between  items-center
-                 w-[90%] h-[90%]
-                ">
-                    <span className="section-name inline-block
-                        bg-[#b5d57f] px-8 py-1
-                        rounded-xl 
-                    "> collections</span> 
-                    
-                    <span className="section-nummber inline-block
-                        bg-[#9ab769] px-6 py-1
-                        rounded-xl
-                        ">/01</span>
-                </div>
-                <div className="section-header-bottom
-                    border-y border-[#F6F6F6] py-4
-                    w-[100%] h-[10%]
-                ">
-    
-                </div>
-            </div>
+            <Section_header name={"collection"} number={"/02"} />
+
+            
+
         </div>
     )
 }
