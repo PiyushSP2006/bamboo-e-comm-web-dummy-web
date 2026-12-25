@@ -4,7 +4,7 @@ export function About_us(){
     return(
         <div className="
             w-[100dvw] h-[100dvh]
-             border-y
+             border-b 
         ">
             <Section_header name={"About Us"} number={"/01"}/>
 
