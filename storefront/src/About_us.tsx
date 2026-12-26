@@ -4,7 +4,7 @@ export function About_us(){
     return(
         <div className="
             w-[100dvw] h-[100dvh]
-             border-b 
+             border-b border-[#F6F6F6]
         ">
             <Section_header name={"About Us"} number={"/01"}/>
 
@@ -21,7 +21,9 @@ export function About_us(){
                 ">
                     <div 
                     className=" md:w-[50%] my-[2%]">
-                    <h1 className=" text-4xl md:text-5xl">Rooted in nature.<br/> Designed for <span className="text-6xl md:text-7xl">Life</span></h1>
+                    <h1 className=" text-4xl md:text-5xl">Rooted in nature.
+                        <br/> Designed for 
+                        <span className="text-6xl md:text-7xl font-script">Life</span></h1>
                     </div>
                     <div className="px-5 md:w-[50%] mt-[2%]">
                         <p className="text-base">We believe the things we use every day should bring us closer to nature. From everyday essentials to thoughtfully designed homeware, we embrace the natural beauty of bamboo to create products that blend simplicity, functionality and timeless design. </p>

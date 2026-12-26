@@ -1,6 +1,8 @@
 .square-thing{
-    width: 100dvw;
-    height:30dvh;
+    margin-left: 10%;
+    margin-top: 5%;
+    width: 80dvw;
+    height:80dvh;
     background-color: white; 
     display: flex;
     flex-direction: row;
@@ -10,22 +12,61 @@
     margin: 0;
     padding: 0;
 }
-.r1,.r2,.r3,.r4,.r5,.r6{
-    height: 90%;
-    width:2%;
-    
-    /* border-radius: 50%; */
-    margin-left: 2%;
+.personal-frame-thing{
+    background: red;
+    width: 35%;
+    height: 80%;
+    margin-top: 5%;
+    margin-left: 20%;
+    clip-path: shape(
+    from 16.11% 32%,
+
+    curve to 23% 23.82% with 16.11% 23.82%,
+    line to 67% 23.82%,
+
+    curve to 73.76% 29.98% with 73.76% 23.82%,
+    curve to 64% 35.58% with 73.76% 33%,
+    curve to 70.22% 40% with 70.22% 35.58%,
+
+    line to 70.22% 67%,
+    curve to 64% 73.45% with 70.22% 73.45%,
+
+    line to 22% 73.45%,
+    curve to 16.11% 67.91% with 16.11% 73.45%,
+
+    curve to 20.6% 60.05% with 16.11% 63%,
+    curve to 17.77% 55.06% with 20.6% 57%,
+    curve to 16.11% 32% with 16.11% 52%,
+
+    close
+);
+
 }
-.r1,.r4{
-    width: 2%;
-    background-color: rgb(202, 202, 202);
-}
-.r2,.r5{
-    width: 1.6%;
-    background-color: rgb(233, 233, 233);
-}
-.r3,.r6{
-    width:1%;
-    background-color: rgb(231, 230, 230);
-}
+
+/* 
+style={{
+    clipPath: `shape(
+        from 8% 0%,
+
+        line to 92% 0%,
+        curve to 100% 8% with 100% 0%,
+
+        curve to 90% 20% with 100% 15%,
+        curve to 100% 28% with 100% 20%,
+
+        line to 100% 92%,
+        curve to 92% 100% with 100% 100%,
+
+        line to 8% 100%,
+        curve to 0% 92% with 0% 100%,
+
+        line to 0% 80%,
+        curve to 10% 70% with 0% 74%,
+        curve to 0% 62% with 0% 70%,
+
+        line to 0% 8%,
+        curve to 8% 0% with 0% 0%,
+
+        close
+    )`
+}} */
