@@ -1,9 +1,14 @@
+import { useRef } from "react"
 import RoundedThing from "./additional_components/Rounded_things"
 import SquareThing from "./additional_components/square_things"
+import { useTextReveal } from "./hooks/useTextReveal"
 
 export function Herosection(){
+    const sectionRef = useRef<HTMLDivElement>(null);
+    useTextReveal(sectionRef);
+
     return(
-        <div className=" herosection-wrapper
+        <div ref={sectionRef} className=" herosection-wrapper
                     w-[100dvw] 
                     h-[60dvh] md:h-[100dvh]
                     bg-[pink]
@@ -17,19 +22,19 @@ export function Herosection(){
 
         <div className="relative w-full">
 
-            <h1 className="text-[12.5cqw] font-heading font-extrabold
+            <h1 data-reveal className="text-[12.5cqw] font-heading font-extrabold
                 tracking-[-0.06em] leading-[0.9]">
                 YOUR
             </h1>
 
-            <span className="absolute top-[5.5cqw]
+            <span data-reveal className="absolute top-[5.5cqw]
                 left-[10cqw] text-[16cqw]
                 font-script font-normal
                 text-[#b5d57f] leading-none z-10">
                 Lifestyle
             </span>
 
-            <h1 className="text-[12.5cqw] font-heading font-extrabold
+            <h1 data-reveal className="text-[12.5cqw] font-heading font-extrabold
                 tracking-[-0.06em] leading-[0.9]
                 mt-[9.5cqw] ml-[4.5cqw]">
                 REDEFINED
@@ -101,7 +106,7 @@ export function Herosection(){
     {/* Small green description */}
     <div className="absolute left-[4%] bottom-[23%]">
 
-        <p className="text-[#b5d57f] font-body font-normal
+        <p data-reveal className="text-[#b5d57f] font-body font-normal
             text-[max(11px,1.4cqw)] leading-[1.4]">
 
             Bamboo bottles,
@@ -119,7 +124,7 @@ export function Herosection(){
     <div className="absolute bottom-[8%] left-[4%]
         w-[35%]">
 
-        <p className="text-white/75 font-body font-normal
+        <p data-reveal className="text-white/75 font-body font-normal
             text-[max(10px,1.1cqw)] leading-[1.6]">
 
             Thoughtfully crafted bamboo essentials

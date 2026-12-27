@@ -1,24 +1,28 @@
+import { useRef } from "react";
 import { Section_header } from "./additional_components/Section_header";
 import RoundedThing from "./additional_components/Rounded_things";
 import { Featured_product_details } from "./additional_components/Features-left-text";
 import { Featured_product_preview } from "./additional_components/Featured_right-text";
+import { useTextReveal } from "./hooks/useTextReveal";
 export function Featured(){
+    const sectionRef = useRef<HTMLDivElement>(null);
+    useTextReveal(sectionRef);
+
     return(
-        <div className="w-[100dvw] h-[130dvh] my-[5%]">
+        <div ref={sectionRef} className="w-[100dvw] h-[130dvh] my-[5%] bg-linear-to-b from-[#f0f0f0] to-white">
             <Section_header name={"Featured "} number={"/03"} />
             <div className="h-[75%] w-[96%] md:w-[90%] 
-                bg-[white]
                 mx-[5%] md:mx-[5%]">
-            <div className="section-main-wrapper-top
+            <div data-reveal-group className="section-main-wrapper-top
                                     w-[100%] h-[30%]
                                     flex flex-col md:flex-row 
                                 ">
                 <div 
                     className=" md:w-[70%] my-[2%] " >
                     <h1 className="text-4xl md:text-5xl">
-                        Naturally beautiful. <br/>Exceptionally 
+                        <span data-reveal className="inline-block">Naturally beautiful. <br/>Exceptionally </span>
                         <span className="flex items-center gap-2 w-full">
-                        <span className="text-5xl sm:text-6xl md:text-7xl whitespace-nowrap shrink-0 font-script">
+                        <span data-reveal className="text-5xl sm:text-6xl md:text-7xl whitespace-nowrap shrink-0 font-script">
                             Everyday.
                         </span>
                         <span className="flex-1 min-w-0">
@@ -28,7 +32,7 @@ export function Featured(){
                     </h1>
                 </div>
                 <div className="px-0 md:w-[30%] mt-[2%] ">
-                    <p className=" hidden md:block md:text-base ">Meet our handpicked favourites, where natural textures meet thoughtful design. Discover everyday essentials that are as beautiful to look at as they are effortless to use. </p>
+                    <p data-reveal className=" hidden md:block md:text-base ">Meet our handpicked favourites, where natural textures meet thoughtful design. Discover everyday essentials that are as beautiful to look at as they are effortless to use. </p>
                 </div>                            
             </div>
             <div className="section-main-wrapper-bottom w-[100%] h-[85%]  mt-[2.5%] flex flex-row">

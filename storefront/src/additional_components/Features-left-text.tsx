@@ -4,20 +4,20 @@ export function Featured_product_details() {
             justify-between p-[8%] text-white">
 
             {/* Product title */}
-            <h1 className="text-4xl md:text-5xl 
+            <h1 data-reveal-group data-reveal className="text-4xl md:text-5xl 
                 font-medium tracking-tight leading-none">
                 Bamboo-<br />
                 containersss
 
             </h1>
 
-            <div className="w-full">
+            <div data-reveal-group className="w-full">
 
                 {/* Product specifications */}
                 <div className="w-full flex flex-col gap-3 
                     text-xs md:text-sm">
 
-                    <div className="flex justify-between 
+                    <div data-reveal className="flex justify-between 
                         border-y border-white/10 py-3">
                         <span className="text-white/70">
                             Material
@@ -25,7 +25,7 @@ export function Featured_product_details() {
                         <span>SOME KIND OF BAMBOO IG</span>
                     </div>
 
-                    <div className="flex justify-between 
+                    <div data-reveal className="flex justify-between 
                         border-y border-white/10 py-3">
                         <span className="text-white/70">
                             Color
@@ -33,7 +33,7 @@ export function Featured_product_details() {
                         <span>WARM BROWN,GREEN </span>
                     </div>
 
-                    <div className="flex justify-between 
+                    <div data-reveal className="flex justify-between 
                         border-y border-white/10 py-3">
                         <span className="text-white/70">
                             Dimension
@@ -59,7 +59,7 @@ export function Featured_product_details() {
                 <div className="flex items-center 
                     justify-between mt-8">
 
-                    <span className="text-xl font-medium">
+                    <span data-reveal className="text-xl font-medium">
                         rs480
                     </span>
 

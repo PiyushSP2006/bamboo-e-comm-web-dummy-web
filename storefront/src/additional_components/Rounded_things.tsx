@@ -13,7 +13,7 @@ export default function RoundedThing({
     return (
         <div
             style={{ width, height }}
-            className="flex flex-row bg-white"
+            className="flex flex-row bg-none"
         >
             {roundWidths.map((roundWidth, index) => (
                 <div

@@ -1,27 +1,32 @@
+import { useRef } from "react"
 import RoundedThing from "./additional_components/Rounded_things"
 import { Section_header } from "./additional_components/Section_header"
 import SquareThing from "./additional_components/square_things"
+import { useTextReveal } from "./hooks/useTextReveal"
 
 export function Collections(){
+    const sectionRef = useRef<HTMLDivElement>(null);
+    useTextReveal(sectionRef);
+
     return(
-        <div className="
+        <div ref={sectionRef} className="
             w-[100dvw] h-[150dvh]
+            bg-linear-to-b from-[#f0f0f0] to-white
         ">
             <Section_header name={"collection"} number={"/02"} />
             <div className="h-[75%] w-[96%] md:w-[90%] 
-                bg-[white]
                 mx-[5%] md:mx-[5%]">
-                <div className="section-main-wrapper-top
+                <div data-reveal-group className="section-main-wrapper-top
                         w-[100%] h-[30%]
                         flex flex-col md:flex-row 
                     ">
                         <div 
                         className=" md:w-[50%] my-[2%] " >
                             <h1 className="text-4xl md:text-5xl">
-                                A little more nature in
+                                <span data-reveal className="inline-block">A little more nature in</span>
 
                                 <span className="flex items-center gap-2 w-full">
-                                    <span className="text-5xl sm:text-6xl md:text-7xl whitespace-nowrap shrink-0 font-script">
+                                    <span data-reveal className="text-5xl sm:text-6xl md:text-7xl whitespace-nowrap shrink-0 font-script">
                                         Everyday.
                                     </span>
 
@@ -32,23 +37,23 @@ export function Collections(){
                             </h1>
                         </div>
                         <div className="px-5 md:w-[50%] mt-[2%]">
-                            <p className=" hidden md:block md:text-base ">We believe the things we use every day should bring us closer to nature. From everyday essentials to thoughtfully designed homeware, we embrace the natural beauty of bamboo to create products that blend simplicity, functionality and timeless design. </p>
+                            <p data-reveal className=" hidden md:block md:text-base ">We believe the things we use every day should bring us closer to nature. From everyday essentials to thoughtfully designed homeware, we embrace the natural beauty of bamboo to create products that blend simplicity, functionality and timeless design. </p>
                         </div>
                     
                 </div>
                 
                 {/* write code to make the box design */}
-                <div className="box-design-kinda-thing w-[100%] h-[10%] bg-[white] mr-[2%] flex flex-row
+                <div data-reveal-group className="box-design-kinda-thing w-[100%] h-[10%] mr-[2%] flex flex-row
                     border-b border-[#F6F6F6]
                 "
                                 
                 >
-                    <span className=" inline-block mr-[2%]">sort by</span>
+                    <span data-reveal className=" inline-block mr-[2%]">sort by</span>
                     <SquareThing width="70%" height="100%"/>
-                    <span className="mx-[2%]"> something</span>
-                    <span className="mx-[2%]">something</span>
+                    <span data-reveal className="mx-[2%]"> something</span>
+                    <span data-reveal className="mx-[2%]">something</span>
                 </div>
-                <div className="section-main-wrapper-bottom h-[70%] w-[100%] bg-[white] mr-[2%] md:mr-[0]"
+                <div data-reveal-group className="section-main-wrapper-bottom h-[70%] w-[100%] mr-[2%] md:mr-[0]"
                 > 
                 {/* <div className="section-main-left
                 md:w-[20%] md:h-[100%] bg-[red]">
@@ -67,7 +72,7 @@ export function Collections(){
         md:border-r border-gray-200
         pr-4 py-8
     ">
-        <p className="text-sm text-gray-500">
+        <p data-reveal className="text-sm text-gray-500">
             Thoughtfully crafted
             <br />
             for everyday living.
@@ -123,7 +128,7 @@ export function Collections(){
         <div className="p-5">
 
             <div className="flex justify-between items-center flex-wrap gap-2">
-                <h2 className="text-xl font-semibold">
+                <h2 data-reveal className="text-xl font-semibold">
                     Classic Bamboo Bottle
                 </h2>
 
@@ -132,7 +137,7 @@ export function Collections(){
                 </span>
             </div>
 
-            <p className="text-sm text-gray-500 mt-2">
+            <p data-reveal className="text-sm text-gray-500 mt-2">
                 Naturally crafted for
                 <br />
                 everyday hydration.

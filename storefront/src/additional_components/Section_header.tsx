@@ -1,11 +1,17 @@
+import { useRef } from "react";
+import { useTextReveal } from "../hooks/useTextReveal";
+
 interface SectionHeaderProps {
     name: string;
     number: number | string;
 }
 
 export function Section_header(parameter: SectionHeaderProps){
+    const headerRef = useRef<HTMLDivElement>(null);
+    useTextReveal(headerRef);
+
     return(
-        <div className=" section-header
+        <div ref={headerRef} className=" section-header
                 flex flex-col justify-center items-center
                 w-[100%] h-[15dvh]
             ">
@@ -13,12 +19,12 @@ export function Section_header(parameter: SectionHeaderProps){
                  flex flex-row justify-between  items-center
                  w-[90%] h-[95%]
                 ">
-                    <span className="section-name inline-block
+                    <span data-reveal className="section-name inline-block
                         bg-[#b5d57f] px-8 py-1
                         rounded-xl 
                     "> {parameter.name}</span> 
                     
-                    <span className="section-nummber inline-block
+                    <span data-reveal className="section-nummber inline-block
                         bg-[#9ab769] px-6 py-1
                         rounded-xl
                         ">{parameter.number}</span>
